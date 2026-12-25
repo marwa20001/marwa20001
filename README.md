@@ -31,11 +31,11 @@ I build machine-learning systems that end in a **decision** (whom to target, whe
 
 Earlier work: [heart failure prediction](https://github.com/marwa20001/Machine-Learning-for-Early-Detection-of-Heart-Failure), [house price prediction](https://github.com/marwa20001/house-price-prediction).
 
-Every project in the tables has tests, continuous integration, a licence and a README that reports results on public data, including where the method falls short.
+Every project in the tables has tests, continuous integration, a licence and a README that explains what it does and where it falls short.
 
 ## Skills
 
-**Languages and data:** Python (pandas, NumPy, scikit-learn, statsmodels, FastAPI), SQL (PostgreSQL, MySQL, SQLite), C++
-**Machine learning:** classification and calibration, uplift modelling, time-series forecasting, anomaly detection, explainability, evaluation design
-**Networking and security:** TCP/IP, subnetting and routing (CCNA training), packet and log analysis, intrusion detection, ethical hacking training
-**BI and engineering:** Power BI, Tableau, data warehousing and ETL, Git, Docker, GitHub Actions
+- **Languages and data:** Python (pandas, NumPy, scikit-learn, statsmodels, FastAPI), SQL (PostgreSQL, MySQL, SQLite), C++
+- **Machine learning:** classification and calibration, uplift modelling, time-series forecasting, anomaly detection, explainability, evaluation design
+- **Networking and security:** TCP/IP, subnetting and routing (CCNA training), packet and log analysis, intrusion detection, ethical hacking training
+- **BI and engineering:** Power BI, Tableau, data warehousing and ETL, Git, Docker, GitHub Actions
