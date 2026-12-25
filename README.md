@@ -22,6 +22,31 @@ I build machine-learning systems that end in a **decision** (whom to target, whe
 | [auth-log-sentinel](https://github.com/marwa20001/auth-log-sentinel) | SSH attack detection from auth logs | Brute force, spraying, botnet and compromise rules; HTML/JSON reports; run on real LogHub logs |
 | [subnet-planner](https://github.com/marwa20001/subnet-planner) | VLSM planner and Cisco IOS generator | /31 links, route summarisation, DHCP and OSPF configuration |
 
+### Business intelligence and analytics
+
+| Project | What it does | Highlights |
+|---|---|---|
+| [music-store-bi-warehouse](https://github.com/marwa20001/music-store-bi-warehouse) | Star-schema warehouse and KPI analytics | Reconciled ETL, window-function SQL, cohort retention, RFM segments |
+| [ab-test-toolkit](https://github.com/marwa20001/ab-test-toolkit) | Experiment analysis | Sample size, sequential testing that survives peeking, Bayesian summaries, simulation checks |
+| [data-quality-monitor](https://github.com/marwa20001/data-quality-monitor) | Data validation before dashboards | Schema and range rules, PSI / KS drift, pipeline exit codes |
+
+### Computer engineering
+
+| Project | What it does | Highlights |
+|---|---|---|
+| [rv32i-emulator](https://github.com/marwa20001/rv32i-emulator) | RISC-V RV32I simulator and assembler | All 37 base instructions, two-pass assembler, recursion and system calls |
+| [cache-simulator](https://github.com/marwa20001/cache-simulator) | Trace-driven CPU cache model | Associativity, LRU/FIFO/random, write policies, loop order and tiling, AMAT |
+| [cpu-scheduler-sim](https://github.com/marwa20001/cpu-scheduler-sim) | OS scheduling simulator | FCFS to MLFQ, aging, context-switch cost, Gantt charts |
+
+### More networking and IoT
+
+| Project | What it does | Highlights |
+|---|---|---|
+| [routing-protocol-sim](https://github.com/marwa20001/routing-protocol-sim) | Link-state and distance-vector routing | OSPF-style flooding, count to infinity, split horizon limits |
+| [reliable-udp](https://github.com/marwa20001/reliable-udp) | Reliable transfer over UDP | Stop-and-Wait, Go-Back-N, Selective Repeat under loss and reordering |
+| [mini-mqtt-broker](https://github.com/marwa20001/mini-mqtt-broker) | MQTT 3.1.1 broker and IoT gateway | asyncio, wildcards, retained and last-will messages, Paho interoperability |
+| [imu-sensor-fusion](https://github.com/marwa20001/imu-sensor-fusion) | Sensor fusion for devices | Complementary and Kalman filters, GPS outage, C fixed-point code |
+
 ### Full systems
 
 | Project | What it does | Highlights |
@@ -36,6 +61,7 @@ Every project in the tables has tests, continuous integration, a licence and a R
 ## Skills
 
 - **Languages and data:** Python (pandas, NumPy, scikit-learn, statsmodels, FastAPI), SQL (PostgreSQL, MySQL, SQLite), C++
-- **Machine learning:** classification and calibration, uplift modelling, time-series forecasting, anomaly detection, explainability, evaluation design
-- **Networking and security:** TCP/IP, subnetting and routing (CCNA training), packet and log analysis, intrusion detection, ethical hacking training
+- **Machine learning and statistics:** classification and calibration, uplift modelling, time-series forecasting, anomaly detection, explainability, A/B testing, Kalman filtering
+- **Networking and security:** TCP/IP, subnetting and routing protocols (CCNA training), reliable transport, MQTT, packet and log analysis, intrusion detection, ethical hacking training
+- **Computer engineering:** RISC-V assembly, cache and memory hierarchy, OS scheduling, embedded C and fixed-point arithmetic
 - **BI and engineering:** Power BI, Tableau, data warehousing and ETL, Git, Docker, GitHub Actions
