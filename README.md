@@ -1,7 +1,9 @@
+
 # Hi, I'm Marwa Al-Sheyyab
 
-Computer and network engineer working in data analytics and machine learning, based in Irbid, Jordan.
-I build machine-learning systems that end in a **decision** (whom to target, when to alert, what to block), and measure them on public data.
+Computer Systems and Networks Engineering graduate with a Master's degree in Business Intelligence and Analytics, based in Jordan.
+
+My research and technical interests include **Machine Learning, Artificial Intelligence, Business Intelligence, Computer Engineering, Network Engineering, and Cybersecurity**.
 
 ## Projects
 
